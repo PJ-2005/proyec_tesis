@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Empresa de Laminado y Enchapados</title>
+    <title>Laminado & Enchapado Villa Sur E.I.R.L.</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
     <!-- HEADER -->
     <header>
-        <div class="logo">MiEmpresa</div>
+        <div class="logo">Villa Sur</div>
         <nav>
             <ul>
                 <li><a href="#inicio">Inicio</a></li>
@@ -84,14 +84,47 @@
             <textarea placeholder="Mensaje" required></textarea>
             <button type="submit">Enviar</button>
         </form>
-        <p>Tel: +51 999 999 999 | Email: info@miempresa.com</p>
+        <p>Tel: +51 999 999 999 | Email: info@villasureirl.com</p>
         <p>Dirección: Av. Principal 123, Lima - Perú</p>
     </section>
 
     <!-- FOOTER -->
     <footer>
-        <p>&copy; 2025 MiEmpresa. Todos los derechos reservados.</p>
+        <p>&copy; 2025 Laminado & Enchapado Villa Sur E.I.R.L. Todos los derechos reservados.</p>
     </footer>
+
+    <!-- MODAL DE BIENVENIDA -->
+    <div id="welcomeModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>BIENVENID@S A</h2>
+            <p><strong>LAMINADO & ENCHAPADO VILLA SUR E.I.R.L.</strong></p>
+        </div>
+    </div>
+
+    <!-- SCRIPT -->
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const modal = document.getElementById("welcomeModal");
+        const closeBtn = document.querySelector(".close");
+
+        // Mostrar modal inmediatamente
+        modal.style.display = "block";
+
+        // Cerrar con X
+        closeBtn.onclick = function() {
+            modal.style.display = "none";
+        }
+
+        // Cerrar haciendo clic afuera
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    });
+</script>
+
 
 </body>
 </html>
