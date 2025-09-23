@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maderas Villa Sur E.I.R.L. - Más de 10 años de experiencia</title>
+    <title>Villa Sur - Láminas y Enchapados de Calidad</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary-color: #3e2723;
-            --secondary-color: #5d4037;
-            --accent-color: #8d6e63;
-            --light-color: #f5f5f5;
-            --dark-color: #2e1e1b;
+            --primary-color: #2e7d32;
+            --secondary-color: #4caf50;
+            --accent-color: #8bc34a;
+            --light-color: #f1f8e9;
+            --dark-color: #1b5e20;
             --text-color: #333;
-            --gold-color: #c8a971;
-            --font-title: 'Playfair Display', serif;
-            --font-body: 'Raleway', sans-serif;
+            --gray-color: #757575;
+            --font-title: 'Montserrat', sans-serif;
+            --font-body: 'Open Sans', sans-serif;
         }
         
         * {
@@ -27,7 +27,7 @@
         
         body {
             font-family: var(--font-body);
-            background-color: #faf7f2;
+            background-color: #f9f9f9;
             color: var(--text-color);
             line-height: 1.6;
         }
@@ -40,13 +40,12 @@
         
         /* Header */
         header {
-            background-color: var(--primary-color);
-            color: white;
+            background-color: white;
             padding: 1rem 0;
             position: sticky;
             top: 0;
             z-index: 100;
-            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.2);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
         }
         
         .header-content {
@@ -63,31 +62,12 @@
         .logo h1 {
             font-family: var(--font-title);
             font-size: 1.8rem;
-            margin-left: 10px;
             font-weight: 700;
-        }
-        
-        .logo-img {
-            width: 60px;
-            height: 60px;
-            background-color: var(--gold-color);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: bold;
-            font-size: 1.5rem;
             color: var(--primary-color);
         }
         
-        .years-badge {
-            background-color: var(--gold-color);
-            color: var(--primary-color);
-            padding: 0.3rem 0.8rem;
-            border-radius: 20px;
-            font-weight: bold;
-            margin-left: 1rem;
-            font-size: 0.9rem;
+        .logo span {
+            color: var(--secondary-color);
         }
         
         nav ul {
@@ -100,29 +80,30 @@
         }
         
         nav ul li a {
-            color: white;
+            color: var(--text-color);
             text-decoration: none;
             font-weight: 500;
             transition: color 0.3s;
-            font-size: 1.1rem;
+            font-size: 1rem;
         }
         
         nav ul li a:hover {
-            color: var(--gold-color);
+            color: var(--primary-color);
         }
         
         .cart-icon {
             position: relative;
             cursor: pointer;
             font-size: 1.3rem;
+            color: var(--primary-color);
         }
         
         .cart-count {
             position: absolute;
             top: -10px;
             right: -10px;
-            background-color: var(--gold-color);
-            color: var(--primary-color);
+            background-color: var(--primary-color);
+            color: white;
             border-radius: 50%;
             width: 22px;
             height: 22px;
@@ -135,7 +116,7 @@
         
         /* Hero Section */
         .hero {
-            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1628744404730-5e143358539b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');
             background-size: cover;
             background-position: center;
             color: white;
@@ -145,13 +126,13 @@
         
         .hero h2 {
             font-family: var(--font-title);
-            font-size: 3rem;
+            font-size: 2.8rem;
             margin-bottom: 1.5rem;
             text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
         }
         
         .hero p {
-            font-size: 1.3rem;
+            font-size: 1.2rem;
             max-width: 800px;
             margin: 0 auto 2.5rem;
             font-weight: 300;
@@ -159,8 +140,8 @@
         
         .btn {
             display: inline-block;
-            background-color: var(--gold-color);
-            color: var(--primary-color);
+            background-color: var(--primary-color);
+            color: white;
             padding: 1rem 2rem;
             border: none;
             border-radius: 5px;
@@ -168,13 +149,209 @@
             font-weight: bold;
             cursor: pointer;
             transition: all 0.3s;
-            font-size: 1.1rem;
+            font-size: 1rem;
         }
         
         .btn:hover {
-            background-color: #b8945f;
+            background-color: var(--dark-color);
             transform: translateY(-3px);
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Categories Section */
+        .categories {
+            padding: 4rem 0;
+            background-color: white;
+        }
+        
+        .section-title {
+            font-family: var(--font-title);
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--primary-color);
+            position: relative;
+            padding-bottom: 0.8rem;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary-color);
+        }
+        
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        
+        .category-card {
+            background-color: var(--light-color);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .category-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+        
+        .category-title {
+            font-family: var(--font-title);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--dark-color);
+        }
+        
+        .category-desc {
+            color: var(--gray-color);
+            margin-bottom: 1.5rem;
+        }
+        
+        /* Products Section */
+        .products {
+            padding: 5rem 0;
+            background-color: #f5f5f5;
+        }
+        
+        .filter-bar {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .filter-group {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .filter-group label {
+            font-weight: 600;
+            color: var(--dark-color);
+        }
+        
+        .filter-group select {
+            padding: 0.5rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: white;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.8rem;
+            z-index: 10;
+        }
+        
+        .product-img {
+            height: 200px;
+            background-color: #f1f1f1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .product-card:hover .product-img img {
+            transform: scale(1.05);
+        }
+        
+        .product-info {
+            padding: 1.5rem;
+        }
+        
+        .product-title {
+            font-family: var(--font-title);
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: var(--dark-color);
+        }
+        
+        .product-desc {
+            color: var(--gray-color);
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+        
+        .product-price {
+            font-weight: bold;
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            margin-bottom: 1.2rem;
+        }
+        
+        .add-to-cart {
+            width: 100%;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 0.8rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            font-size: 1rem;
+        }
+        
+        .add-to-cart:hover {
+            background-color: var(--dark-color);
         }
         
         /* About Section */
@@ -206,147 +383,117 @@
             display: block;
         }
         
-        .section-title {
-            font-family: var(--font-title);
-            font-size: 2.5rem;
-            margin-bottom: 1.5rem;
-            color: var(--primary-color);
-            position: relative;
-            padding-bottom: 0.8rem;
-        }
-        
-        .section-title::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 80px;
-            height: 4px;
-            background-color: var(--gold-color);
-        }
-        
         .about-text p {
             margin-bottom: 1.5rem;
             font-size: 1.1rem;
             line-height: 1.8;
         }
         
-        /* Products Section */
-        .products {
+        /* Contact Section */
+        .contact {
             padding: 5rem 0;
-            background-color: #f5f2ec;
+            background-color: #f5f5f5;
         }
         
-        .products-header {
-            text-align: center;
-            margin-bottom: 3rem;
-        }
-        
-        .products-header .section-title {
-            display: inline-block;
-            margin-bottom: 0.5rem;
-        }
-        
-        .products-header .section-title::after {
-            left: 50%;
-            transform: translateX(-50%);
-        }
-        
-        .product-grid {
+        .contact-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 2.5rem;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
         }
         
-        .product-card {
+        .contact-info {
             background-color: white;
+            padding: 2rem;
             border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
-            transition: all 0.3s ease;
-            position: relative;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
         }
         
-        .product-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
-        }
-        
-        .product-badge {
-            position: absolute;
-            top: 15px;
-            right: 15px;
-            background-color: var(--gold-color);
+        .contact-info h3 {
+            font-family: var(--font-title);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
             color: var(--primary-color);
-            padding: 0.3rem 0.8rem;
-            border-radius: 20px;
-            font-weight: bold;
-            font-size: 0.8rem;
-            z-index: 10;
         }
         
-        .product-img {
-            height: 220px;
-            background-color: #e5e5e5;
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            background-color: var(--light-color);
+            border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #777;
-            font-weight: bold;
-            overflow: hidden;
+            margin-right: 1rem;
+            color: var(--primary-color);
+            font-size: 1.2rem;
         }
         
-        .product-img img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s;
+        .contact-text {
+            flex: 1;
         }
         
-        .product-card:hover .product-img img {
-            transform: scale(1.05);
+        .contact-form {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
         }
         
-        .product-info {
-            padding: 1.8rem;
-        }
-        
-        .product-title {
+        .contact-form h3 {
             font-family: var(--font-title);
-            font-size: 1.4rem;
-            margin-bottom: 0.8rem;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
             color: var(--dark-color);
         }
         
-        .product-desc {
-            color: #666;
-            margin-bottom: 1.2rem;
-            font-size: 0.95rem;
-            line-height: 1.6;
-        }
-        
-        .product-price {
-            font-weight: bold;
-            font-size: 1.3rem;
-            color: var(--primary-color);
-            margin-bottom: 1.2rem;
-        }
-        
-        .add-to-cart {
+        .form-group input,
+        .form-group textarea {
             width: 100%;
-            background-color: var(--primary-color);
-            color: white;
-            border: none;
-            padding: 0.9rem;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
             border-radius: 5px;
-            cursor: pointer;
-            font-weight: bold;
-            transition: background-color 0.3s;
-            font-size: 1rem;
+            font-family: var(--font-body);
         }
         
-        .add-to-cart:hover {
-            background-color: var(--secondary-color);
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* Map Section */
+        .map-section {
+            padding: 3rem 0;
+            background-color: white;
+        }
+        
+        .map-container {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            height: 450px;
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
         }
         
         /* Cart Modal */
@@ -369,7 +516,7 @@
         }
         
         .cart-header {
-            padding: 1.8rem;
+            padding: 1.5rem;
             background-color: var(--primary-color);
             color: white;
             display: flex;
@@ -392,7 +539,7 @@
         }
         
         .close-cart:hover {
-            color: var(--gold-color);
+            color: var(--accent-color);
         }
         
         .cart-items {
@@ -416,9 +563,6 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #777;
-            font-size: 0.8rem;
-            text-align: center;
             border-radius: 5px;
             overflow: hidden;
         }
@@ -487,7 +631,7 @@
         }
         
         .cart-footer {
-            padding: 1.8rem;
+            padding: 1.5rem;
             border-top: 1px solid #eee;
             background-color: #f9f9f9;
         }
@@ -503,8 +647,8 @@
         
         .checkout-btn {
             width: 100%;
-            background-color: var(--gold-color);
-            color: var(--primary-color);
+            background-color: var(--primary-color);
+            color: white;
             border: none;
             padding: 1.2rem;
             border-radius: 5px;
@@ -515,7 +659,7 @@
         }
         
         .checkout-btn:hover {
-            background-color: #b8945f;
+            background-color: var(--dark-color);
         }
         
         .empty-cart {
@@ -539,9 +683,62 @@
             display: block;
         }
         
+        /* Checkout Modal */
+        .checkout-modal {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.9);
+            width: 90%;
+            max-width: 600px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            z-index: 1001;
+            padding: 2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+        }
+        
+        .checkout-modal.open {
+            opacity: 1;
+            visibility: visible;
+            transform: translate(-50%, -50%) scale(1);
+        }
+        
+        .checkout-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .checkout-title {
+            font-family: var(--font-title);
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+        
+        .close-checkout {
+            background: none;
+            border: none;
+            color: #777;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        .checkout-form {
+            max-height: 60vh;
+            overflow-y: auto;
+            padding-right: 1rem;
+        }
+        
         /* Footer */
         footer {
-            background-color: var(--primary-color);
+            background-color: var(--dark-color);
             color: white;
             padding: 4rem 0 2rem;
         }
@@ -568,7 +765,25 @@
             left: 0;
             width: 50px;
             height: 3px;
-            background-color: var(--gold-color);
+            background-color: var(--accent-color);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
         }
         
         .contact-info p {
@@ -579,7 +794,7 @@
         
         .contact-info i {
             margin-right: 12px;
-            color: var(--gold-color);
+            color: var(--accent-color);
             font-size: 1.2rem;
         }
         
@@ -587,6 +802,7 @@
             display: flex;
             gap: 1.2rem;
             margin-top: 1.5rem;
+            margin-bottom: 1.5rem;
         }
         
         .social-icons a {
@@ -596,7 +812,7 @@
         }
         
         .social-icons a:hover {
-            color: var(--gold-color);
+            color: var(--accent-color);
         }
         
         .footer-bottom {
@@ -640,11 +856,20 @@
             }
             
             .hero h2 {
-                font-size: 2.5rem;
+                font-size: 2.2rem;
             }
             
             .cart-modal {
                 width: 320px;
+            }
+            
+            .filter-bar {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
             }
         }
         
@@ -658,15 +883,24 @@
             }
             
             .hero h2 {
-                font-size: 2rem;
+                font-size: 1.8rem;
             }
             
             .hero p {
-                font-size: 1.1rem;
+                font-size: 1rem;
             }
             
             .section-title {
-                font-size: 2rem;
+                font-size: 1.8rem;
+            }
+            
+            .checkout-modal {
+                width: 95%;
+                padding: 1.5rem;
+            }
+            
+            .map-container {
+                height: 300px;
             }
         }
     </style>
@@ -676,17 +910,14 @@
     <header>
         <div class="container header-content">
             <div class="logo">
-                <div class="logo-img">MVS</div>
-                <h1>Maderas Villa Sur</h1>
-                <div class="years-badge">+10 años</div>
+                <h1>Villa <span>Sur</span></h1>
             </div>
             <nav>
                 <ul>
-                    <li><a href="#">Inicio</a></li>
-                    <li><a href="#">Productos</a></li>
-                    <li><a href="#">Nosotros</a></li>
-                    <li><a href="#">Proyectos</a></li>
-                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#products">Productos</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#contact">Contacto</a></li>
                     <li class="cart-icon" id="cartButton">
                         <i class="fas fa-shopping-cart"></i>
                         <span class="cart-count">0</span>
@@ -697,26 +928,42 @@
     </header>
 
     <!-- Hero Section -->
-    <section class="hero">
+    <section class="hero" id="home">
         <div class="container">
-            <h2>Calidad y tradición en maderas</h2>
-            <p>Más de una década proporcionando las mejores maderas para tus proyectos. Calidad garantizada y servicio personalizado.</p>
-            <a href="#products" class="btn">Ver Catálogo</a>
+            <h2>Láminas y Enchapados de Calidad</h2>
+            <p>Descubre nuestra amplia gama de productos para transformar tus espacios con elegancia y durabilidad</p>
+            <a href="#products" class="btn">Ver Productos</a>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section class="about">
+    <!-- Categories Section -->
+    <section class="categories">
         <div class="container">
-            <div class="about-content">
-                <div class="about-text">
-                    <h2 class="section-title">Nuestra Historia</h2>
-                    <p>Desde 2013, Maderas Villa Sur E.I.R.L. ha sido sinónimo de calidad y confianza en el sector maderero. Nuestra trayectoria de más de 10 años nos avala como líderes en la distribución de maderas finas y productos derivados.</p>
-                    <p>Trabajamos con los mejores proveedores nacionales e internacionales para garantizar que cada producto cumpla con los más altos estándares de calidad y sostenibilidad.</p>
-                    <p>Nuestro equipo de expertos está siempre disponible para asesorarle en la selección de la madera perfecta para cada proyecto, ya sea para construcción, decoración o ebanistería.</p>
+            <h2 class="section-title">Nuestras Categorías</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-th-large"></i>
+                    </div>
+                    <h3 class="category-title">Laminados</h3>
+                    <p class="category-desc">Amplia variedad de láminas para todo tipo de proyectos y aplicaciones.</p>
+                    <a href="#laminados" class="btn">Explorar</a>
                 </div>
-                <div class="about-image">
-                    <img src="https://images.unsplash.com/photo-1586023492125-27a3a4d4be43?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Nuestra historia">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-border-style"></i>
+                    </div>
+                    <h3 class="category-title">Enchapados</h3>
+                    <p class="category-desc">Servicios profesionales de enchapado para interiores y exteriores.</p>
+                    <a href="#enchapados" class="btn">Explorar</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="category-title">Servicios</h3>
+                    <p class="category-desc">Instalación profesional y asesoría técnica especializada.</p>
+                    <a href="#servicios" class="btn">Explorar</a>
                 </div>
             </div>
         </div>
@@ -725,35 +972,60 @@
     <!-- Products Section -->
     <section class="products" id="products">
         <div class="container">
-            <div class="products-header">
-                <h2 class="section-title">Nuestros Productos</h2>
-                <p>Descubre nuestra selección de maderas finas y productos de calidad</p>
+            <h2 class="section-title">Nuestros Productos</h2>
+            
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label for="category">Categoría:</label>
+                    <select id="category">
+                        <option value="all">Todos</option>
+                        <option value="laminados">Laminados</option>
+                        <option value="enchapados">Enchapados</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="price">Precio:</label>
+                    <select id="price">
+                        <option value="all">Todos</option>
+                        <option value="low">Menor a Mayor</option>
+                        <option value="high">Mayor a Menor</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="color">Color:</label>
+                    <select id="color">
+                        <option value="all">Todos</option>
+                        <option value="light">Claros</option>
+                        <option value="dark">Oscuros</option>
+                    </select>
+                </div>
             </div>
+            
             <div class="product-grid">
                 <!-- Product 1 -->
                 <div class="product-card">
                     <div class="product-badge">Nuevo</div>
                     <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1596541223130-4e330d4365f7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Madera de Roble">
+                        <img src="https://images.unsplash.com/photo-1590649880760-2d4b0f523de7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Lámina Texturizada">
                     </div>
                     <div class="product-info">
-                        <h3 class="product-title">Madera de Roble</h3>
-                        <p class="product-desc">Madera de roble macizo, ideal para muebles de alta calidad y suelos. Duradero y con vetas únicas.</p>
-                        <p class="product-price">S/ 185.90</p>
-                        <button class="add-to-cart" data-id="1" data-name="Madera de Roble" data-price="185.90" data-img="https://images.unsplash.com/photo-1596541223130-4e330d4365f7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80">Agregar al Carrito</button>
+                        <h3 class="product-title">Lámina Texturizada</h3>
+                        <p class="product-desc">Lámina de alta resistencia con acabado texturizado, ideal para interiores.</p>
+                        <p class="product-price">S/ 85.90</p>
+                        <button class="add-to-cart" data-id="1" data-name="Lámina Texturizada" data-price="85.90" data-img="https://images.unsplash.com/photo-1590649880760-2d4b0f523de7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80">Agregar al Carrito</button>
                     </div>
                 </div>
                 
                 <!-- Product 2 -->
                 <div class="product-card">
                     <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1601584115197-04df55055653?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80" alt="Madera de Cedro">
+                        <img src="https://images.unsplash.com/photo-1635256622888-3d65478271c9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Lámina Lisa">
                     </div>
                     <div class="product-info">
-                        <h3 class="product-title">Madera de Cedro</h3>
-                        <p class="product-desc">Cedro de primera calidad, resistente a insectos y putrefacción. Perfecto para proyectos exteriores.</p>
-                        <p class="product-price">S/ 142.50</p>
-                        <button class="add-to-cart" data-id="2" data-name="Madera de Cedro" data-price="142.50" data-img="https://images.unsplash.com/photo-1601584115197-04df55055653?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80">Agregar al Carrito</button>
+                        <h3 class="product-title">Lámina Lisa</h3>
+                        <p class="product-desc">Lámina con acabado liso y brillante, perfecta para superficies modernas.</p>
+                        <p class="product-price">S/ 72.50</p>
+                        <button class="add-to-cart" data-id="2" data-name="Lámina Lisa" data-price="72.50" data-img="https://images.unsplash.com/photo-1635256622888-3d65478271c9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80">Agregar al Carrito</button>
                     </div>
                 </div>
                 
@@ -761,28 +1033,130 @@
                 <div class="product-card">
                     <div class="product-badge">Popular</div>
                     <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1595433361325-1e1aac6b6d6c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Madera de Pino">
+                        <img src="https://images.unsplash.com/photo-1616137422495-1e9e46e2aa77?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Enchapado Clásico">
                     </div>
                     <div class="product-info">
-                        <h3 class="product-title">Madera de Pino</h3>
-                        <p class="product-desc">Pino tratado de alta resistencia. Versátil y económico, perfecto para estructuras y proyectos DIY.</p>
-                        <p class="product-price">S/ 98.00</p>
-                        <button class="add-to-cart" data-id="3" data-name="Madera de Pino" data-price="98.00" data-img="https://images.unsplash.com/photo-1595433361325-1e1aac6b6d6c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80">Agregar al Carrito</button>
+                        <h3 class="product-title">Enchapado Clásico</h3>
+                        <p class="product-desc">Enchapado elegante con patrón clásico, perfecto para muebles y paredes.</p>
+                        <p class="product-price">S/ 120.00</p>
+                        <button class="add-to-cart" data-id="3" data-name="Enchapado Clásico" data-price="120.00" data-img="https://images.unsplash.com/photo-1616137422495-1e9e46e2aa77?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80">Agregar al Carrito</button>
                     </div>
                 </div>
                 
                 <!-- Product 4 -->
                 <div class="product-card">
                     <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1598024055260-ea5a8f305d12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Madera de Caoba">
+                        <img src="https://images.unsplash.com/photo-1599619585752-c3f01dd27e2c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Enchapado Moderno">
                     </div>
                     <div class="product-info">
-                        <h3 class="product-title">Madera de Caoba</h3>
-                        <p class="product-desc">Caoba premium importada. Excelente para muebles finos, ebanistería y trabajos de tallado detallado.</p>
-                        <p class="product-price">S/ 289.90</p>
-                        <button class="add-to-cart" data-id="4" data-name="Madera de Caoba" data-price="289.90" data-img="https://images.unsplash.com/photo-1598024055260-ea5a8f305d12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80">Agregar al Carrito</button>
+                        <h3 class="product-title">Enchapado Moderno</h3>
+                        <p class="product-desc">Diseño contemporáneo con textura suave, ideal para interiores modernos.</p>
+                        <p class="product-price">S/ 135.90</p>
+                        <button class="add-to-cart" data-id="4" data-name="Enchapado Moderno" data-price="135.90" data-img="https://images.unsplash.com/photo-1599619585752-c3f01dd27e2c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80">Agregar al Carrito</button>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Nuestra Historia</h2>
+                    <p>Villa Sur es una empresa con más de 10 años de experiencia en el sector de láminas y enchapes. Nos especializamos en proporcionar productos de la más alta calidad para proyectos residenciales y comerciales.</p>
+                    <p>Nuestra misión es transformar espacios con productos duraderos y elegantes, brindando asesoramiento especializado y un servicio personalizado a cada uno de nuestros clientes.</p>
+                    <p>Trabajamos con los mejores proveedores y utilizamos tecnología de vanguardia para garantizar que cada producto cumpla con los más altos estándares de calidad.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1053&q=80" alt="Nuestra historia">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Dirección</h4>
+                            <p>Av. Principal 123, Villa Sur</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Teléfono</h4>
+                            <p>(01) 555-1234</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <p>info@villasur.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Horario de Atención</h4>
+                            <p>Lun - Sáb: 8:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Envíanos un Mensaje</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Nuestra Ubicación</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3899.641357624621!2d-76.93398562509489!3d-12.204788788044507!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105b900567ea323%3A0x1e7d444be27a4bbb!2sLAMINAS%20%26%20ENCHAPES%20VILLA%20SUR%20E.I.R.L.!5e0!3m2!1ses-419!2spe!4v1758059620272!5m2!1ses-419!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
         </div>
     </section>
@@ -805,8 +1179,44 @@
                 <span>Total:</span>
                 <span id="cartTotal">S/ 0.00</span>
             </div>
-            <button class="checkout-btn">Proceder al Pago</button>
+            <button class="checkout-btn" id="checkoutBtn">Finalizar Compra</button>
         </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-header">
+            <h3 class="checkout-title">Finalizar Compra</h3>
+            <button class="close-checkout" id="closeCheckout">&times;</button>
+        </div>
+        <form class="checkout-form" id="checkoutForm">
+            <div class="form-group">
+                <label for="customerName">Nombre Completo</label>
+                <input type="text" id="customerName" required>
+            </div>
+            <div class="form-group">
+                <label for="customerEmail">Email</label>
+                <input type="email" id="customerEmail" required>
+            </div>
+            <div class="form-group">
+                <label for="customerPhone">Teléfono</label>
+                <input type="tel" id="customerPhone" required>
+            </div>
+            <div class="form-group">
+                <label for="customerAddress">Dirección de Entrega</label>
+                <textarea id="customerAddress" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="paymentMethod">Método de Pago</label>
+                <select id="paymentMethod" required>
+                    <option value="">Seleccione un método</option>
+                    <option value="cash">Contra Entrega</option>
+                    <option value="transfer">Transferencia Bancaria</option>
+                    <option value="card">Tarjeta de Crédito/Débito</option>
+                </select>
+            </div>
+            <button type="submit" class="btn">Confirmar Pedido</button>
+        </form>
     </div>
 
     <!-- Footer -->
@@ -814,31 +1224,34 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
-                    <h3>Maderas Villa Sur</h3>
-                    <p>Más de 10 años proporcionando maderas de la más alta calidad para proyectos residenciales y comerciales.</p>
-                </div>
-                <div class="footer-section">
-                    <h3>Contacto</h3>
-                    <div class="contact-info">
-                        <p><i class="fas fa-map-marker-alt"></i> Av. Los Madereros 123, Villa Sur</p>
-                        <p><i class="fas fa-phone"></i> (01) 555-1234</p>
-                        <p><i class="fas fa-envelope"></i> info@maderasvillasure.com</p>
-                        <p><i class="fas fa-clock"></i> Lun-Sáb: 8:00 AM - 6:00 PM</p>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h3>Síguenos</h3>
-                    <p>Conecta con nosotros en redes sociales para ver nuestros proyectos y promociones.</p>
+                    <h3>Villa Sur</h3>
+                    <p>Más de 10 años proporcionando láminas y enchapes de la más alta calidad para proyectos residenciales y comerciales.</p>
                     <div class="social-icons">
                         <a href="#"><i class="fab fa-facebook"></i></a>
                         <a href="#"><i class="fab fa-instagram"></i></a>
                         <a href="#"><i class="fab fa-whatsapp"></i></a>
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#products">Productos</a></li>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Villa Sur</p>
+                        <p><i class="fas fa-phone"></i> (01) 555-1234</p>
+                        <p><i class="fas fa-envelope"></i> info@villasur.com</p>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2023 Maderas Villa Sur E.I.R.L. - Todos los derechos reservados</p>
+                <p>&copy; 2023 Villa Sur - Todos los derechos reservados</p>
             </div>
         </div>
     </footer>
@@ -855,6 +1268,11 @@
             const cartCount = document.querySelector('.cart-count');
             const addToCartButtons = document.querySelectorAll('.add-to-cart');
             const emptyCart = document.getElementById('emptyCart');
+            const checkoutBtn = document.getElementById('checkoutBtn');
+            const checkoutModal = document.getElementById('checkoutModal');
+            const closeCheckout = document.getElementById('closeCheckout');
+            const checkoutForm = document.getElementById('checkoutForm');
+            const contactForm = document.getElementById('contactForm');
             
             // Carrito
             let cart = [];
@@ -874,6 +1292,20 @@
             overlay.addEventListener('click', function() {
                 cartModal.classList.remove('open');
                 overlay.classList.remove('active');
+                checkoutModal.classList.remove('open');
+            });
+            
+            // Abrir checkout
+            checkoutBtn.addEventListener('click', function() {
+                if (cart.length > 0) {
+                    checkoutModal.classList.add('open');
+                    overlay.classList.add('active');
+                }
+            });
+            
+            // Cerrar checkout
+            closeCheckout.addEventListener('click', function() {
+                checkoutModal.classList.remove('open');
             });
             
             // Agregar producto al carrito
@@ -916,7 +1348,12 @@
                 
                 if (cart.length === 0) {
                     cartItems.appendChild(emptyCart.cloneNode(true));
+                    checkoutBtn.disabled = true;
+                    checkoutBtn.style.opacity = '0.6';
                 } else {
+                    checkoutBtn.disabled = false;
+                    checkoutBtn.style.opacity = '1';
+                    
                     // Recorrer productos en el carrito
                     cart.forEach(item => {
                         const itemTotal = item.price * item.quantity;
@@ -987,6 +1424,23 @@
                     });
                 });
             }
+            
+            // Procesar checkout
+            checkoutForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('¡Pedido realizado con éxito! Nos comunicaremos contigo pronto para coordinar la entrega.');
+                cart = [];
+                updateCart();
+                checkoutModal.classList.remove('open');
+                overlay.classList.remove('active');
+            });
+            
+            // Procesar contacto
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('¡Mensaje enviado con éxito! Nos comunicaremos contigo pronto.');
+                contactForm.reset();
+            });
             
             // Inicializar carrito
             updateCart();
